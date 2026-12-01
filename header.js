@@ -6,7 +6,7 @@
   var NAME = "Lord Literleck";
   var TAGLINE = "// learning to make games from scratch";
   // Path from the site root to the sigil image. Empty hides the slot until the sigil exists.
-  var SIGIL = "";
+  var SIGIL = "assets/favicon.svg";
   var MENU = [["Devlog", "index.html"], ["Games", "games.html"], ["About", "about.html"]];
   // A link appears once its account exists. Add more lines as accounts are created.
   var LINKS = [
